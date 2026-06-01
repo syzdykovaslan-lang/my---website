@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Retro Pop — натуральные газированные напитки в современном ретро-стиле." />
+  <title>Retro Pop — Modern Retro Beverage</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,600;0,9..40,700;1,9..40,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">К содержимому</a>
+
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a class="logo" href="#top" aria-label="Retro Pop — на главную">
+        <span class="logo-mark" aria-hidden="true">★</span>
+        <span class="logo-text">Retro Pop</span>
+      </a>
+      <nav class="nav" aria-label="Основная навигация">
+        <a href="#flavors">Вкусы</a>
+        <a href="#story">История</a>
+        <a href="#reviews">Отзывы</a>
+        <a href="#shop">Магазин</a>
+      </nav>
+      <a class="btn btn-primary header-cta" href="#shop">Заказать</a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="mobile-nav" aria-label="Открыть меню">
+        <span></span><span></span>
+      </button>
+    </div>
+    <nav class="mobile-nav" id="mobile-nav" hidden>
+      <a href="#flavors">Вкусы</a>
+      <a href="#story">История</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#shop">Магазин</a>
+      <a class="btn btn-primary" href="#shop">Заказать</a>
+    </nav>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="badge">100% натурально</span>
+            <span class="eyebrow-line">С 1962 — снова в моде</span>
+          </p>
+          <h1 id="hero-title" class="hero-title">
+            <span class="hero-title-line">Пей</span>
+            <span class="hero-title-line hero-title-accent">ретро.</span>
+            <span class="hero-title-line">Живи ярко.</span>
+          </h1>
+          <p class="hero-lead">
+            Газированные напитки с настоящими фруктами, без искусственных красителей.
+            Вкус детства — рецептура нового века.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#shop">Попробовать набор</a>
+            <a class="btn btn-ghost btn-lg" href="#flavors">Все вкусы</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">
+          <div class="hero-ring hero-ring-1"></div>
+          <div class="hero-ring hero-ring-2"></div>
+          <div class="can-stack">
+            <div class="can can-main">
+              <div class="can-top"></div>
+              <div class="can-body">
+                <span class="can-label">Retro</span>
+                <span class="can-flavor">Cherry</span>
+              </div>
+            </div>
+            <div class="can can-side can-side-left">
+              <div class="can-body can-body-lime">
+                <span class="can-flavor">Lime</span>
+              </div>
+            </div>
+            <div class="can can-side can-side-right">
+              <div class="can-body can-body-grape">
+                <span class="can-flavor">Grape</span>
+              </div>
+            </div>
+          </div>
+          <p class="hero-caption">Limited · Summer Drop</p>
+        </div>
+      </div>
+      <div class="flavor-ticker" aria-label="Популярные вкусы">
+        <div class="ticker-track">
+          <span>Cherry Pop</span><span class="star">✦</span>
+          <span>Ginger Zing</span><span class="star">✦</span>
+          <span>Cloud Cream</span><span class="star">✦</span>
+          <span>Tropical Sky</span><span class="star">✦</span>
+          <span>Lavender Fizz</span><span class="star">✦</span>
+          <span>Peach Soda</span><span class="star">✦</span>
+          <span>Cherry Pop</span><span class="star">✦</span>
+          <span>Ginger Zing</span><span class="star">✦</span>
+          <span>Cloud Cream</span><span class="star">✦</span>
+          <span>Tropical Sky</span><span class="star">✦</span>
+          <span>Lavender Fizz</span><span class="star">✦</span>
+          <span>Peach Soda</span><span class="star">✦</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section flavors" id="flavors" aria-labelledby="flavors-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Коллекция</p>
+          <h2 id="flavors-title">Шесть вкусов — шесть настроений</h2>
+          <p class="section-desc">Каждая банка — отдельная история. Выбирайте по цвету, настроению или компании.</p>
+        </div>
+        <div class="flavor-grid">
+          <article class="flavor-card" style="--card-bg: var(--ruby-soft)">
+            <span class="flavor-num">01</span>
+            <h3>Cherry Pop</h3>
+            <p>Сочная вишня и лёгкая кислинка. Классика soda fountain.</p>
+            <span class="flavor-tag">Bestseller</span>
+          </article>
+          <article class="flavor-card" style="--card-bg: var(--lavender)">
+            <span class="flavor-num">02</span>
+            <h3>Lavender Fizz</h3>
+            <p>Цветочные ноты и мягкая газировка для вечерних встреч.</p>
+          </article>
+          <article class="flavor-card" style="--card-bg: var(--sky)">
+            <span class="flavor-num">03</span>
+            <h3>Tropical Sky</h3>
+            <p>Ананас, маракуйя и прохладный финиш — как отпуск в банке.</p>
+          </article>
+          <article class="flavor-card" style="--card-bg: var(--yellow)">
+            <span class="flavor-num">04</span>
+            <h3>Ginger Zing</h3>
+            <p>Острый имбирь и цитрус — бодрит без кофеина.</p>
+          </article>
+          <article class="flavor-card" style="--card-bg: var(--lime)">
+            <span class="flavor-num">05</span>
+            <h3>Lime Spritz</h3>
+            <p>Зелёный лайм и мята — самый освежающий в линейке.</p>
+          </article>
+          <article class="flavor-card" style="--card-bg: var(--peach)">
+            <span class="flavor-num">06</span>
+            <h3>Peach Soda</h3>
+            <p>Спелый персик и ваниль — десерт, который можно пить.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section story" id="story" aria-labelledby="story-title">
+      <div class="container story-grid">
+        <div class="story-media">
+          <div class="stamp" aria-hidden="true">
+            <span>Est.</span>
+            <strong>1962</strong>
+            <span>Original</span>
+          </div>
+          <div class="story-photo">
+            <div class="photo-overlay"></div>
+          </div>
+        </div>
+        <div class="story-copy">
+          <p class="section-label">Наша история</p>
+          <h2 id="story-title">Soda shop эпохи, перезапущенный для сегодня</h2>
+          <p>
+            Retro Pop начинался как семейная газировка в маленьком пригороде.
+            Мы варили сиропы в медных котлах, разливали в стекло и подавали со льдом
+            на деревянных подносах.
+          </p>
+          <p>
+            Сегодня мы сохраняем тот же дух — честные ингредиенты, смелые вкусы
+            и этикет, который хочется оставить на полке. Меньше сахара, больше характера.
+          </p>
+          <ul class="story-stats">
+            <li><strong>12</strong><span>натуральных ингредиентов в среднем</span></li>
+            <li><strong>0</strong><span>искусственных красителей</span></li>
+            <li><strong>48</strong><span>городов доставки</span></li>
+          </ul>
+          <a class="btn btn-secondary" href="#shop">Узнать больше</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section benefits" aria-labelledby="benefits-title">
+      <div class="container">
+        <div class="section-head section-head-center">
+          <p class="section-label">Почему мы</p>
+          <h2 id="benefits-title">Сделано как раньше. Пьётся как сейчас.</h2>
+        </div>
+        <div class="benefits-grid">
+          <div class="benefit">
+            <div class="benefit-icon" aria-hidden="true">🌿</div>
+            <h3>Чистый состав</h3>
+            <p>Только сок, специи и газировка. Никаких E-номеров.</p>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon" aria-hidden="true">♻️</div>
+            <h3>Упаковка</h3>
+            <p>Алюминиевые банки — 100% перерабатываемые материалы.</p>
+          </div>
+          <div class="benefit">
+            <div class="benefit-icon" aria-hidden="true">🧊</div>
+            <h3>Холодная подача</h3>
+            <p>Доставляем в термобоксах — идеальная температура с первого глотка.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section reviews" id="reviews" aria-labelledby="reviews-title">
+      <div class="container">
+        <div class="section-head">
+          <p class="section-label">Отзывы</p>
+          <h2 id="reviews-title">Люди говорят громче рекламы</h2>
+        </div>
+        <div class="reviews-slider">
+          <div class="reviews-track" id="reviews-track">
+            <blockquote class="review-card">
+              <p>«Наконец-то газировка, которая не приторная. Cherry Pop — мой новый ритуал после работы.»</p>
+              <footer>
+                <cite>Марина К.</cite>
+                <span>Москва</span>
+              </footer>
+            </blockquote>
+            <blockquote class="review-card">
+              <p>«Упаковка — отдельный восторг. Поставил банки на полку, гости сразу спрашивают, где купить.»</p>
+              <footer>
+                <cite>Алексей Д.</cite>
+                <span>Санкт-Петербург</span>
+              </footer>
+            </blockquote>
+            <blockquote class="review-card">
+              <p>«Lavender Fizz удивил — не ожидала цветочный вкус без «мыла». Очень тонко и стильно.»</p>
+              <footer>
+                <cite>София Л.</cite>
+                <span>Казань</span>
+              </footer>
+            </blockquote>
+          </div>
+          <div class="reviews-controls">
+            <button type="button" class="review-btn" data-dir="-1" aria-label="Предыдущий отзыв">←</button>
+            <button type="button" class="review-btn" data-dir="1" aria-label="Следующий отзыв">→</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta" id="shop" aria-labelledby="cta-title">
+      <div class="container cta-inner">
+        <div class="cta-copy">
+          <p class="section-label">Стартовый набор</p>
+          <h2 id="cta-title">Пробный бокс — 6 вкусов</h2>
+          <p class="cta-price"><span class="price-old">2 490 ₽</span> <strong>1 990 ₽</strong></p>
+          <p>Бесплатная доставка при первом заказе. Отмена в любой момент.</p>
+          <form class="cta-form" id="order-form">
+            <label class="sr-only" for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="your@email.com" required autocomplete="email" />
+            <button type="submit" class="btn btn-primary btn-lg">Оформить заказ</button>
+          </form>
+          <p class="form-message" id="form-message" role="status" hidden></p>
+        </div>
+        <div class="cta-visual" aria-hidden="true">
+          <div class="box-3d">
+            <div class="box-face box-front">6×</div>
+            <div class="box-face box-side"></div>
+            <div class="box-face box-top"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="#top">
+          <span class="logo-mark" aria-hidden="true">★</span>
+          <span class="logo-text">Retro Pop</span>
+        </a>
+        <p>Натуральная газировка с характером.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Футер">
+        <div>
+          <h3>Магазин</h3>
+          <a href="#flavors">Вкусы</a>
+          <a href="#shop">Наборы</a>
+          <a href="#shop">Подарочные карты</a>
+        </div>
+        <div>
+          <h3>Компания</h3>
+          <a href="#story">О нас</a>
+          <a href="#">Контакты</a>
+          <a href="#">Опт</a>
+        </div>
+        <div>
+          <h3>Соцсети</h3>
+          <a href="#">Instagram</a>
+          <a href="#">TikTok</a>
+          <a href="#">Telegram</a>
+        </div>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <p>© 2026 Retro Pop. Шаблон по мотивам <a href="https://www.figma.com/site/Z4qPx2ColoG3wSDI2HoJos/Modern-Retro-Beverage-Brand--Community-" target="_blank" rel="noopener">Modern-Retro Beverage Brand</a>.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
